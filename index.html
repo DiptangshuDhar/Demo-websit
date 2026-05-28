@@ -1,142 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WebUI - AIG Customer Data Platforms</title>
-    
-    <!-- Remix Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
-    
-    <!-- Custom Style Sheet -->
-    <link rel="stylesheet" href="assets/css/style.css">
-  </head>
-  
-  <body>
-    <div id="main">
-      
-      <!-- Premium Glassmorphic Header Navigation -->
-      <div id="header">
-        <div id="Logo">
-          <img src="https://cdn.prod.website-files.com/61fa531ad9a1484544f939d0/61fa57450628d876b13f3c06_logo.svg" alt="AIG Logo">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebUI - AIG Customer Data Platforms</title>
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <!-- Custom Style Sheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <div id="main">
+
+    <!-- Premium Glassmorphic Header Navigation -->
+    <div id="header">
+      <div id="Logo">
+        <img src="https://cdn.prod.website-files.com/61fa531ad9a1484544f939d0/61fa57450628d876b13f3c06_logo.svg"
+          alt="AIG Logo">
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="nav-links">
+        <div class="Menu">
+          <p>Products</p>
         </div>
-        
-        <!-- Navigation Links -->
-        <div class="nav-links">
-          <div class="Menu"><p>Products</p></div>
-          <div class="Menu"><p>Industries</p></div>
-          <div class="Menu"><p>News</p></div>
-          <div class="Menu"><p>Learning</p></div>
-          <div class="Menu"><p>Support</p></div>
-          <div class="Menu">
-            <p>More <i class="ri-arrow-down-s-line"></i></p>
-          </div>
+        <div class="Menu">
+          <p>Industries</p>
         </div>
-
-        <!-- Header Action Items -->
-        <div class="header-actions">
-          <div id="ContactUs">
-            <p><u>Contact Us</u></p>
-            <p>000-0000-000</p>
-          </div>
-
-          <div class="Icon"><i class="ri-search-line"></i></div>
-          <div class="Icon"><i class="ri-global-line"></i></div>
-
-          <div id="Login">
-            <i class="ri-user-fill"></i>
-            <p>Login</p>
-          </div>
-
-          <div id="Try"><p>Try For Free</p></div>
+        <div class="Menu">
+          <p>News</p>
         </div>
-
-        <!-- Mobile Menu Toggle Button -->
-        <div class="menu-toggle" id="menuToggle">
-          <i class="ri-menu-line"></i>
+        <div class="Menu">
+          <p>Learning</p>
         </div>
-      </div> 
-
-      <!-- Top Spacer to offset the fixed header -->
-      <div id="FakeHeader"></div>
-
-      <!-- Page 1: Hero Banner Section -->
-      <div id="page1">
-        <!-- Announcement Strip Alert -->
-        <div id="Strip" class="reveal">
-          <p>Learn why Gartner recognized AIG as the World's #1 Leader in Customer Data Platforms (CDP)</p>
-          <u>Get the report <i class="ri-arrow-right-line"></i></u>
+        <div class="Menu">
+          <p>Support</p>
         </div>
-
-        <div id="Content">
-          <!-- Hero Copy details -->
-          <div id="box1" class="reveal">
-            <h1>Try AIG Starter Suite for free.</h1>
-            <p>Unite marketing, sales, and service in a single app. Try Salesforce Starter Suite today. There's nothing to install.</p>
-
-            <div id="btn">
-              <div id="btn1">Start Free Trial</div>
-              <div id="btn2">Watch Demo</div>
-            </div>
-          </div>
-
-          <!-- Premium 3D Hero Graphic representation -->
-          <div id="box2" class="reveal float-img">
-            <img src="assets/images/aig_hero_dashboard.png" alt="AIG Starter Suite Dashboard UI preview">
-          </div>
+        <div class="Menu">
+          <p>More <i class="ri-arrow-down-s-line"></i></p>
         </div>
       </div>
 
-      <!-- Page 2: Premium Features Grid section -->
-      <div id="page2">
-        <div id="heading" class="reveal">
-          <h1>Learn what AIG products can do for you.</h1>
-          <p class="subtitle">Unify data, accelerate engagement, and empower teams with our modern platform modules.</p>
+      <!-- Header Action Items -->
+      <div class="header-actions">
+        <div id="ContactUs">
+          <p><u>Contact Us</u></p>
+          <p>+91 74999 97861</p>
         </div>
 
-        <!-- Interactive Grid Cards -->
-        <div class="features-grid reveal">
-          <div class="feature-card">
-            <div class="feature-icon sales">
-              <i class="ri-pulse-line"></i>
-            </div>
-            <h3>Sales Starter Suite</h3>
-            <p>Unite marketing, sales, and service inside a single workspace. Track every deal and streamline customer outreach.</p>
-            <a href="#" class="feature-link">Start Free Trial <i class="ri-arrow-right-line"></i></a>
-          </div>
+        <div class="Icon"><i class="ri-search-line"></i></div>
+        <div class="Icon"><i class="ri-global-line"></i></div>
 
-          <div class="feature-card">
-            <div class="feature-icon marketing">
-              <i class="ri-megaphone-line"></i>
-            </div>
-            <h3>CDP Marketing</h3>
-            <p>Reach your ideal audience with absolute precision. Orchestrate campaign tracks and analyze user conversion paths in real-time.</p>
-            <a href="#" class="feature-link">Explore Marketing <i class="ri-arrow-right-line"></i></a>
-          </div>
+        <div id="Login">
+          <i class="ri-user-fill"></i>
+          <p>Login</p>
+        </div>
 
-          <div class="feature-card">
-            <div class="feature-icon support">
-              <i class="ri-customer-service-2-line"></i>
-            </div>
-            <h3>Service Cloud</h3>
-            <p>Deliver premium customer support at scale. Resolve queries faster using AI assistance and centralize support tickets.</p>
-            <a href="#" class="feature-link">Watch Service Demo <i class="ri-arrow-right-line"></i></a>
-          </div>
-
-          <div class="feature-card">
-            <div class="feature-icon cdp">
-              <i class="ri-database-2-line"></i>
-            </div>
-            <h3>Unified Data Hub</h3>
-            <p>Unify customer profile data across all touchpoints. Create deeper insights and deliver highly personalized experiences.</p>
-            <a href="#" class="feature-link">Get CDP Report <i class="ri-arrow-right-line"></i></a>
-          </div>
+        <div id="Try">
+          <p>Try For Free</p>
         </div>
       </div>
-      
+
+      <!-- Mobile Menu Toggle Button -->
+      <div class="menu-toggle" id="menuToggle">
+        <i class="ri-menu-line"></i>
+      </div>
     </div>
 
-    <!-- Custom Interaction Scripts -->
-    <script src="assets/js/script.js"></script>
-  </body>
+    <!-- Top Spacer to offset the fixed header -->
+    <div id="FakeHeader"></div>
+
+    <!-- Page 1: Hero Banner Section -->
+    <div id="page1">
+      <!-- Announcement Strip Alert -->
+      <div id="Strip" class="reveal">
+        <p>Learn why Gartner recognized AIG as the World's #1 Leader in Customer Data Platforms (CDP)</p>
+        <u>Get the report <i class="ri-arrow-right-line"></i></u>
+      </div>
+
+      <div id="Content">
+        <!-- Hero Copy details -->
+        <div id="box1" class="reveal">
+          <h1>Try AIG Starter Suite for free.</h1>
+          <p>Unite marketing, sales, and service in a single app. Try Salesforce Starter Suite today. There's nothing to
+            install.</p>
+
+          <div id="btn">
+            <div id="btn1">Start Free Trial</div>
+            <div id="btn2">Watch Demo</div>
+          </div>
+        </div>
+
+        <!-- Premium 3D Hero Graphic representation -->
+        <div id="box2" class="reveal float-img">
+          <img src="assets/images/aig_hero_dashboard.png" alt="AIG Starter Suite Dashboard UI preview">
+        </div>
+      </div>
+    </div>
+
+    <!-- Page 2: Premium Features Grid section -->
+    <div id="page2">
+      <div id="heading" class="reveal">
+        <h1>Learn what AIG products can do for you.</h1>
+        <p class="subtitle">Unify data, accelerate engagement, and empower teams with our modern platform modules.</p>
+      </div>
+
+      <!-- Interactive Grid Cards -->
+      <div class="features-grid reveal">
+        <div class="feature-card">
+          <div class="feature-icon sales">
+            <i class="ri-pulse-line"></i>
+          </div>
+          <h3>Sales Starter Suite</h3>
+          <p>Unite marketing, sales, and service inside a single workspace. Track every deal and streamline customer
+            outreach.</p>
+          <a href="#" class="feature-link">Start Free Trial <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon marketing">
+            <i class="ri-megaphone-line"></i>
+          </div>
+          <h3>CDP Marketing</h3>
+          <p>Reach your ideal audience with absolute precision. Orchestrate campaign tracks and analyze user conversion
+            paths in real-time.</p>
+          <a href="#" class="feature-link">Explore Marketing <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon support">
+            <i class="ri-customer-service-2-line"></i>
+          </div>
+          <h3>Service Cloud</h3>
+          <p>Deliver premium customer support at scale. Resolve queries faster using AI assistance and centralize
+            support tickets.</p>
+          <a href="#" class="feature-link">Watch Service Demo <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon cdp">
+            <i class="ri-database-2-line"></i>
+          </div>
+          <h3>Unified Data Hub</h3>
+          <p>Unify customer profile data across all touchpoints. Create deeper insights and deliver highly personalized
+            experiences.</p>
+          <a href="#" class="feature-link">Get CDP Report <i class="ri-arrow-right-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Custom Interaction Scripts -->
+  <script src="assets/js/script.js"></script>
+</body>
+
 </html>
