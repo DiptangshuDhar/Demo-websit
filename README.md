@@ -47,6 +47,7 @@ This project adheres to professional web engineering guidelines:
 *   **Interactive Simulation Suite**: Simulates a live platform dashboard including real-time web/mobile ingestion logs, toggleable identity resolution animations, and segment builder counters.
 *   **Searchable FAQ Accordion**: Implements height expansion via modern CSS grids (`grid-template-rows` transition) paired with an instant JavaScript client-side search query filter.
 *   **Newsletter Form Validation**: Handles outline input state styles and mimics subscription post actions with live green checkbox validation banners.
+*   **Dark & White Mode Switcher**: A header actions button that toggles between dark/light mode, fully adapting light sections to deep dark themes using clean CSS variables and transitions, persisted in `localStorage` and matching system user preferences.
 
 ---
 

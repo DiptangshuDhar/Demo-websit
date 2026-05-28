@@ -36,6 +36,32 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // 2.5. Theme Switcher (Dark / Light Mode)
+    const themeToggle = document.getElementById('themeToggle');
+    const themeToggleIcon = themeToggle.querySelector('i');
+
+    const savedTheme = localStorage.getItem('theme');
+    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    
+    if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+        document.body.classList.add('dark-theme');
+        themeToggleIcon.className = 'ri-sun-line';
+    } else {
+        document.body.classList.remove('dark-theme');
+        themeToggleIcon.className = 'ri-moon-line';
+    }
+
+    themeToggle.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+        if (document.body.classList.contains('dark-theme')) {
+            themeToggleIcon.className = 'ri-sun-line';
+            localStorage.setItem('theme', 'dark');
+        } else {
+            themeToggleIcon.className = 'ri-moon-line';
+            localStorage.setItem('theme', 'light');
+        }
+    });
+
     // 3. Scroll Reveal Animations (Premium Fade/Slide effect)
     const revealElements = document.querySelectorAll('.reveal');
     

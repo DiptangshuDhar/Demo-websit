@@ -7,6 +7,9 @@
   --accent: #8b5cf6;        /* Violet */
   --bg-main: #f8fafc;       /* Off-white slate */
   --bg-card: rgba(255, 255, 255, 0.85);
+  --bg-card-inner: white;
+  --bg-faq: #f1f5f9;
+  --bg-nav-mobile: white;
   --text-main: #0f172a;     /* Slate-900 */
   --text-muted: #475569;    /* Slate-600 */
   --border-light: rgba(226, 232, 240, 0.8);
@@ -18,6 +21,23 @@
   --glass-bg: rgba(255, 255, 255, 0.7);
   --glass-border: rgba(255, 255, 255, 0.6);
   --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  --logo-filter: none;
+  --bg-header-scrolled: rgba(255, 255, 255, 0.92);
+}
+
+body.dark-theme {
+  --bg-main: #090d16;       /* Cohesive deep dark slate */
+  --bg-card: rgba(15, 23, 42, 0.6);
+  --bg-card-inner: #0f172a;
+  --bg-faq: #090d16;
+  --bg-nav-mobile: #0f172a;
+  --text-main: #f8fafc;     /* Light slate */
+  --text-muted: #94a3b8;    /* Slate-400 */
+  --border-light: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(9, 13, 22, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --logo-filter: brightness(0) invert(1);
+  --bg-header-scrolled: rgba(9, 13, 22, 0.92);
 }
 
 /* Reset and Global Styles */
@@ -35,6 +55,7 @@ html, body {
   color: var(--text-main);
   scroll-behavior: smooth;
   overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 #main {
@@ -56,13 +77,13 @@ html, body {
   background-color: var(--glass-bg);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+  border-bottom: 1px solid var(--border-light);
   z-index: 1000;
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.4s ease, height 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 #header.scrolled {
-  background-color: rgba(255, 255, 255, 0.92);
+  background-color: var(--bg-header-scrolled);
   box-shadow: var(--shadow-md);
   height: 66px;
 }
@@ -78,6 +99,8 @@ html, body {
   height: 28px;
   width: auto;
   object-fit: contain;
+  filter: var(--logo-filter);
+  transition: filter 0.4s ease;
 }
 
 .nav-links {
@@ -591,6 +614,7 @@ html, body {
   border-radius: 20px;
   padding: 35px;
   box-shadow: var(--shadow-xl);
+  transition: all 0.4s ease;
 }
 
 .stat-item {
@@ -606,7 +630,8 @@ html, body {
   top: 15%;
   height: 70%;
   width: 1px;
-  background-color: rgba(226, 232, 240, 0.8);
+  background-color: var(--border-light);
+  transition: background-color 0.4s ease;
 }
 
 .stat-number {
@@ -636,6 +661,7 @@ html, body {
   justify-content: center;
   position: relative;
   overflow: hidden;
+  transition: background-color 0.4s ease;
 }
 
 .demo-heading {
@@ -674,12 +700,12 @@ html, body {
   gap: 16px;
   padding: 22px;
   border-radius: 16px;
-  background-color: white;
-  border: 1px solid rgba(226, 232, 240, 0.8);
+  background-color: var(--bg-card-inner);
+  border: 1px solid var(--border-light);
   cursor: pointer;
   position: relative;
   overflow: hidden;
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.4s ease, border-color 0.4s ease;
   box-shadow: var(--shadow-sm);
 }
 
@@ -697,7 +723,7 @@ html, body {
 
 .demo-tab.active {
   border-color: rgba(79, 70, 229, 0.4);
-  background-color: white;
+  background-color: var(--bg-card-inner);
   box-shadow: var(--shadow-lg), 0 10px 30px -15px rgba(79, 70, 229, 0.15);
 }
 
@@ -1487,10 +1513,11 @@ html, body {
 #faq-section {
   width: 100%;
   padding: 100px 8%;
-  background-color: #f1f5f9; /* Contrast with dark Page 2 & dark Footer */
+  background-color: var(--bg-faq); /* Contrast with dark Page 2 & dark Footer */
   display: flex;
   flex-direction: column;
   align-items: center;
+  transition: background-color 0.4s ease;
 }
 
 .faq-heading {
@@ -1503,7 +1530,7 @@ html, body {
   font-size: 2.8rem;
   font-weight: 800;
   letter-spacing: -0.02em;
-  background: linear-gradient(135deg, #0f172a 30%, #4f46e5 100%);
+  background: linear-gradient(135deg, var(--text-main) 30%, var(--primary) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   line-height: 1.25;
@@ -1531,12 +1558,12 @@ html, body {
   padding: 14px 20px 14px 48px;
   font-size: 0.95rem;
   border-radius: 30px;
-  border: 1px solid rgba(226, 232, 240, 1);
-  background-color: white;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-card-inner);
   color: var(--text-main);
   outline: none;
   box-shadow: var(--shadow-sm);
-  transition: all 0.3s ease;
+  transition: all 0.4s ease;
 }
 
 .faq-search-box input:focus {
@@ -1554,12 +1581,12 @@ html, body {
 }
 
 .faq-item {
-  background-color: white;
-  border: 1px solid rgba(226, 232, 240, 0.8);
+  background-color: var(--bg-card-inner);
+  border: 1px solid var(--border-light);
   border-radius: 16px;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.4s ease, border-color 0.4s ease;
 }
 
 .faq-item:hover {
@@ -1589,7 +1616,7 @@ html, body {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
   color: var(--text-muted);
   display: flex;
   align-items: center;
@@ -1870,14 +1897,14 @@ html, body {
     left: -100%;
     width: 100%;
     height: calc(100vh - 76px);
-    background-color: white;
+    background-color: var(--bg-nav-mobile);
     flex-direction: column;
     align-items: stretch;
     padding: 40px 8%;
     gap: 16px;
     z-index: 999;
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
-    transition: left 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: left 0.4s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.4s ease;
     overflow-y: auto;
   }
 
@@ -1888,7 +1915,8 @@ html, body {
   .Menu {
     padding: 12px 16px;
     border-radius: 8px;
-    background-color: #f8fafc;
+    background-color: var(--bg-main);
+    transition: background-color 0.4s ease, color 0.2s ease;
   }
 
   .header-actions {
@@ -1911,10 +1939,11 @@ html, body {
   #ContactUs {
     align-items: center;
     margin-right: 0;
-    background-color: #f8fafc;
+    background-color: var(--bg-card-inner);
     padding: 12px;
     border-radius: 8px;
     width: 100%;
+    transition: background-color 0.4s ease;
   }
 
   .header-actions .Icon {
@@ -1923,8 +1952,9 @@ html, body {
 
   #Login {
     justify-content: center;
-    background-color: #f8fafc;
+    background-color: var(--bg-card-inner);
     padding: 12px;
+    transition: background-color 0.4s ease, color 0.2s ease;
   }
 
   #Try {
