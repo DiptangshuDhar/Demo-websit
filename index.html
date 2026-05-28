@@ -102,6 +102,274 @@
       </div>
     </div>
 
+    <!-- Page 1.5: Dynamic Stats Ribbon -->
+    <div id="stats-section" class="reveal">
+      <div class="stats-container">
+        <div class="stat-item">
+          <h2 class="stat-number" data-target="350" data-suffix="M+">0</h2>
+          <p class="stat-label">Unified Profiles Synced</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number" data-target="45" data-suffix="%">0</h2>
+          <p class="stat-label">Avg. Marketing ROI Uplift</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number" data-target="12" data-prefix="&lt; " data-suffix="ms">100</h2>
+          <p class="stat-label">Real-time Profile Ingestion</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Page 1.8: Interactive Product Demo -->
+    <div id="demo-section">
+      <div class="demo-heading reveal">
+        <h1>See AIG in action.</h1>
+        <p class="subtitle">Interact with our real-time platform capabilities below and see how data gets unified.</p>
+      </div>
+
+      <div class="demo-container reveal">
+        <!-- Left Side: Interactive Step Selectors -->
+        <div class="demo-tabs">
+          <div class="demo-tab active" data-tab="ingest">
+            <div class="tab-progress"></div>
+            <div class="tab-icon"><i class="ri-download-cloud-2-line"></i></div>
+            <div class="tab-text">
+              <h4>Real-Time Ingestion</h4>
+              <p>Stream customer event data from web, mobile, and CRM in sub-seconds.</p>
+            </div>
+          </div>
+
+          <div class="demo-tab" data-tab="resolve">
+            <div class="tab-progress"></div>
+            <div class="tab-icon"><i class="ri-node-tree"></i></div>
+            <div class="tab-text">
+              <h4>Identity Resolution</h4>
+              <p>Merge fragmented profiles using deterministic and probabilistic matching.</p>
+            </div>
+          </div>
+
+          <div class="demo-tab" data-tab="segment">
+            <div class="tab-progress"></div>
+            <div class="tab-icon"><i class="ri-filter-3-line"></i></div>
+            <div class="tab-text">
+              <h4>Dynamic Segmentation</h4>
+              <p>Build precise audiences in seconds using plain English commands.</p>
+            </div>
+          </div>
+
+          <div class="demo-tab" data-tab="activate">
+            <div class="tab-progress"></div>
+            <div class="tab-icon"><i class="ri-send-plane-2-line"></i></div>
+            <div class="tab-text">
+              <h4>Omnichannel Activation</h4>
+              <p>Instantly sync segments to downstream platforms like ad networks and email tools.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Live HTML/CSS Screen Mock -->
+        <div class="demo-screen">
+          <div class="screen-header">
+            <div class="screen-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="screen-address">aig.platform.io/console</div>
+          </div>
+          <div class="screen-content">
+
+            <!-- Ingest Content -->
+            <div class="tab-panel active" id="panel-ingest">
+              <div class="ingest-viz">
+                <div class="source-node web">
+                  <i class="ri-global-line"></i>
+                  <span>Web App</span>
+                </div>
+                <div class="source-node mobile">
+                  <i class="ri-smartphone-line"></i>
+                  <span>Mobile App</span>
+                </div>
+                <div class="source-node crm">
+                  <i class="ri-database-line"></i>
+                  <span>CRM Data</span>
+                </div>
+                <div class="central-hub">
+                  <div class="pulse-ring"></div>
+                  <i class="ri-shield-check-line"></i>
+                  <span>AIG Hub</span>
+                </div>
+                <div class="connector-line l1"></div>
+                <div class="connector-line l2"></div>
+                <div class="connector-line l3"></div>
+              </div>
+              <div class="panel-details">
+                <div class="detail-header">
+                  <h5>Live Events Log</h5>
+                  <span class="badge live">● Live</span>
+                </div>
+                <div class="event-stream" id="eventStreamLog">
+                  <!-- Populated dynamically via JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Resolve Content -->
+            <div class="tab-panel" id="panel-resolve">
+              <div class="profile-matching">
+                <div class="raw-profiles">
+                  <div class="raw-card" id="rawCard1">
+                    <span class="source-badge">Cookie ID</span>
+                    <p><strong>ID:</strong> browser_8f192b</p>
+                    <p><strong>Email:</strong> --</p>
+                    <p><strong>Phone:</strong> --</p>
+                    <p><strong>Activity:</strong> Add to cart</p>
+                  </div>
+                  <div class="raw-card" id="rawCard2">
+                    <span class="source-badge">CRM DB</span>
+                    <p><strong>ID:</strong> crm_9921</p>
+                    <p><strong>Email:</strong> alex.s@gmail.com</p>
+                    <p><strong>Phone:</strong> +1 (555) 0192</p>
+                    <p><strong>Activity:</strong> Purchase Offline</p>
+                  </div>
+                </div>
+                <div class="merge-action">
+                  <button class="btn-merge" id="mergeBtn">Resolve Identity</button>
+                  <div class="merge-arrow"><i class="ri-arrow-right-double-line"></i></div>
+                </div>
+                <div class="unified-profile">
+                  <div class="profile-card collapsed" id="unifiedCard">
+                    <div class="profile-card-header">
+                      <div class="avatar"><i class="ri-user-smile-line"></i></div>
+                      <div>
+                        <h5>Alex Smith</h5>
+                        <span class="match-score">Match Score: 98%</span>
+                      </div>
+                    </div>
+                    <div class="profile-card-details">
+                      <p><i class="ri-mail-line"></i> alex.s@gmail.com</p>
+                      <p><i class="ri-phone-line"></i> +1 (555) 0192</p>
+                      <p><i class="ri-fingerprint-line"></i> UUID: 9aa2-4c22-b5e1</p>
+                      <div class="timeline">
+                        <h6>Recent Activities</h6>
+                        <ul>
+                          <li><span>1m ago</span> Add to cart (Web)</li>
+                          <li><span>3h ago</span> Purchase (Offline)</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Segment Content -->
+            <div class="tab-panel" id="panel-segment">
+              <div class="segment-builder">
+                <div class="builder-query">
+                  <h5>Create New Segment</h5>
+                  <div class="query-box">
+                    <span class="query-block">Include profiles where:</span>
+                    <div class="query-conditions">
+                      <div class="condition-row">
+                        <span class="field">Last Active</span>
+                        <span class="operator">is less than</span>
+                        <span class="value">30 days ago</span>
+                      </div>
+                      <span class="conjunction">AND</span>
+                      <div class="condition-row">
+                        <span class="field">Lifetime Value</span>
+                        <span class="operator">is greater than</span>
+                        <span class="value">$200</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="builder-stats">
+                  <div class="donut-chart-box">
+                    <div class="donut-chart">
+                      <div class="donut-center">
+                        <span class="donut-number">42,109</span>
+                        <span class="donut-label">Profiles</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="stat-breakdown">
+                    <p><strong>Segment Size:</strong> 12.4% of base</p>
+                    <p><strong>Confidence:</strong> High (99%)</p>
+                    <button class="btn-create-segment">Save Audience</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Activate Content -->
+            <div class="tab-panel" id="panel-activate">
+              <div class="activation-dashboard">
+                <div class="activation-header">
+                  <h5>Active Destinations</h5>
+                  <span class="badge sync">● In Sync</span>
+                </div>
+                <div class="destination-grid">
+                  <div class="dest-card active">
+                    <div class="dest-meta">
+                      <i class="ri-facebook-box-fill fb"></i>
+                      <h6>Facebook Audiences</h6>
+                    </div>
+                    <div class="dest-status">
+                      <span class="status-indicator">● Active</span>
+                      <span class="status-time">Synced 2m ago</span>
+                    </div>
+                    <div class="dest-progress">
+                      <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                  </div>
+                  <div class="dest-card active">
+                    <div class="dest-meta">
+                      <i class="ri-google-fill google"></i>
+                      <h6>Google Ads</h6>
+                    </div>
+                    <div class="dest-status">
+                      <span class="status-indicator">● Active</span>
+                      <span class="status-time">Synced 4m ago</span>
+                    </div>
+                    <div class="dest-progress">
+                      <div class="progress-bar" style="width: 92%;"></div>
+                    </div>
+                  </div>
+                  <div class="dest-card active">
+                    <div class="dest-meta">
+                      <i class="ri-mail-send-fill email"></i>
+                      <h6>Braze Engagement</h6>
+                    </div>
+                    <div class="dest-status">
+                      <span class="status-indicator">● Active</span>
+                      <span class="status-time">Synced 1m ago</span>
+                    </div>
+                    <div class="dest-progress">
+                      <div class="progress-bar" style="width: 78%;"></div>
+                    </div>
+                  </div>
+                  <div class="dest-card active">
+                    <div class="dest-meta">
+                      <i class="ri-webhook-line webhook"></i>
+                      <h6>Webhooks API</h6>
+                    </div>
+                    <div class="dest-status">
+                      <span class="status-indicator">● Active</span>
+                      <span class="status-time">Real-time</span>
+                    </div>
+                    <div class="dest-progress">
+                      <div class="progress-bar streaming" style="width: 100%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Page 2: Premium Features Grid section -->
     <div id="page2">
       <div id="heading" class="reveal">
@@ -152,6 +420,162 @@
         </div>
       </div>
     </div>
+
+    <!-- Page 3: FAQ Accordion Section -->
+    <div id="faq-section">
+      <div class="faq-heading reveal">
+        <h1>Frequently Asked Questions</h1>
+        <p class="subtitle">Find answers to common questions about AIG's Customer Data Platform.</p>
+
+        <div class="faq-search-box">
+          <i class="ri-search-line"></i>
+          <input type="text" id="faqSearch" placeholder="Search FAQs...">
+        </div>
+      </div>
+
+      <div class="faq-container reveal">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How does AIG CDP handle user privacy and compliance?</h3>
+            <div class="faq-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>AIG CDP is built from the ground up with privacy by design. We support full GDPR, CCPA, and HIPAA compliance, offering real-time consent management, data encryption at rest and in transit, automatic PII masking, and user-deletion webhooks to purge profiles upon request.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Can I connect AIG to my existing Salesforce or CRM systems?</h3>
+            <div class="faq-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Yes, absolutely. AIG provides bidirectional native connectors for Salesforce, HubSpot, Microsoft Dynamics, and major data lakes (Snowflake, BigQuery, Redshift). Data can be imported or exported in near real-time without writing custom ETL pipelines.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What data sources are supported for real-time ingestion?</h3>
+            <div class="faq-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>We support mobile SDKs (iOS, Android, React Native), web SDKs (Javascript, HTML5), server-side libraries (Node.js, Python, Go), cloud storage buckets (S3, GCS), and standard webhook configurations. Any JSON payload can be digested instantly.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How long does identity resolution take to merge profiles?</h3>
+            <div class="faq-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Deterministic merges based on matching emails, phone numbers, or account IDs happen in sub-seconds (typically &lt; 50ms) as the events stream in. Advanced probabilistic identity models run as micro-batches every 10 minutes to compute similarity scores.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Is there a setup fee or custom implementation support?</h3>
+            <div class="faq-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>We offer free trial starter kits with zero setup fees. For Enterprise clients, we provide dedicated Solutions Architects, personalized onboarding plans, custom connector development, and 24/7 SLA-backed support agreements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premium Footer Section -->
+    <footer id="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="https://cdn.prod.website-files.com/61fa531ad9a1484544f939d0/61fa57450628d876b13f3c06_logo.svg" alt="AIG Logo">
+          <p>Empowering businesses to unlock the true potential of their customer data. Secure, real-time, and unified.</p>
+          <div class="footer-socials">
+            <a href="#"><i class="ri-linkedin-box-fill"></i></a>
+            <a href="#"><i class="ri-twitter-x-line"></i></a>
+            <a href="#"><i class="ri-github-fill"></i></a>
+            <a href="#"><i class="ri-youtube-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-newsletter">
+          <h5>Subscribe to our newsletter</h5>
+          <p>Stay up to date with the latest customer data strategies and product updates.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+              <button type="submit" id="newsletterSubmitBtn">Subscribe <i class="ri-arrow-right-line"></i></button>
+            </div>
+            <span class="form-feedback" id="newsletterFeedback"></span>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-middle">
+        <div class="footer-links-col">
+          <h6>Product</h6>
+          <ul>
+            <li><a href="#">Data Ingestion</a></li>
+            <li><a href="#">Identity Resolution</a></li>
+            <li><a href="#">Audience Builder</a></li>
+            <li><a href="#">Activation Channels</a></li>
+            <li><a href="#">Pricing Plans</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h6>Industries</h6>
+          <ul>
+            <li><a href="#">E-Commerce</a></li>
+            <li><a href="#">Financial Services</a></li>
+            <li><a href="#">Healthcare</a></li>
+            <li><a href="#">Travel &amp; Hospitality</a></li>
+            <li><a href="#">Telecoms</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h6>Resources</h6>
+          <ul>
+            <li><a href="#">Gartner Leader Report</a></li>
+            <li><a href="#">API Documentation</a></li>
+            <li><a href="#">Developer SDKs</a></li>
+            <li><a href="#">Customer Case Studies</a></li>
+            <li><a href="#">AIG Academy</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h6>Company</h6>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers <span class="hiring-badge">We're hiring!</span></a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#">Security Trust</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AIG Customer Data Platforms, Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security Center</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </footer>
 
   </div>
 

@@ -43,7 +43,10 @@ This project adheres to professional web engineering guidelines:
 
 ### 4. Interactive Performance
 *   **Dynamic Glassmorphism**: Nav bar features a blur filter (`backdrop-filter`) that remains light on start and adapts with background opacity and shadow once scrolled past `50px`.
-*   **Scroll Reveals**: Avoids scroll-hijacking or resource-heavy scroll listeners by utilizing the modern browser **Intersection Observer API** to trigger CSS reveal classes.
+*   **Scroll Reveals**: Avoids scroll-hijacking or resource-heavy scroll listeners by utilizing the modern browser **Intersection Observer API** to trigger CSS reveal classes and trigger stat count-up counters.
+*   **Interactive Simulation Suite**: Simulates a live platform dashboard including real-time web/mobile ingestion logs, toggleable identity resolution animations, and segment builder counters.
+*   **Searchable FAQ Accordion**: Implements height expansion via modern CSS grids (`grid-template-rows` transition) paired with an instant JavaScript client-side search query filter.
+*   **Newsletter Form Validation**: Handles outline input state styles and mimics subscription post actions with live green checkbox validation banners.
 
 ---
 
